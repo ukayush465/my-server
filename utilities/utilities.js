@@ -6,7 +6,7 @@ let my_image_url = `/vandana/my-photos/passwords`;
 
 
 const white_list = {
-    origin : ["https://my-photos-vlss.onrender.com/"],
+    origin : ["https://my-photos-vlss.onrender.com"],
     methods : ["GET","POST"],
     allowedHeaders : ["Content-Type"]
 }
