@@ -1,9 +1,12 @@
 import express from "express";
-import { PORT,my_image_url } from "../utilities/utilities.js";
+
+import { PORT,my_image_url,white_list } from "../utilities/utilities.js";
 import {clients} from "../utilities/client.js";
 
 
 const server = express();
+
+server.use(cors(white_list))
 
 server.use(express.json());
 
