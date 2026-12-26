@@ -1,5 +1,5 @@
 import express from "express";
-
+import cors from "cors";
 import { PORT,my_image_url,white_list } from "../utilities/utilities.js";
 import {clients} from "../utilities/client.js";
 
