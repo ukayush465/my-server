@@ -1,6 +1,6 @@
 import express from "express";
 import { PORT,my_image_url } from "../utilities/utilities.js";
-import { my_image_passwords } from "../utilities/database.js";
+import {clients} from "../utilities/client.js";
 
 
 const server = express();
@@ -13,12 +13,12 @@ server.get("/",(req,res)=>{
 });
 
 server.get(my_image_url,(req,res)=>{
-    res.status(200).json({"passwords":my_image_passwords});
-})
+    res.status(200).json({"passwords" : clients.vandana.my_photos.passwords});
+    clients.vandana.my_photos.visit++;
+});
 
 
 server.listen(PORT,()=>{
-    console.log(`http://localhost:${PORT}/`);
-    
+    console.log(`http://localhost:${PORT}/`);  
 });
 
